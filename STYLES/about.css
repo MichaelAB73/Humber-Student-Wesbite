@@ -1,0 +1,270 @@
+*{ /* Targets every element on page */
+    margin: 0; /* Both Margin and Padding go to default */
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+    height: 100%; /* Fits the entirity of the browser */
+    background-color: #fffffc;
+}
+
+header {
+    width: 100%; /* Spans full width */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center; /* Align Icons and Logo Center */
+    justify-content: flex-end; /* Pushes all items to end */
+    background-color: #ffc857;
+    border-bottom: none;
+}
+
+.logo {
+    height: 100px;
+    margin-right: 400px; /* Pushes Logo left from icons to avoid flex-end */
+}
+
+.icons {
+    height: 30px;
+    display: flex; /* Flex each icon */
+    justify-content: space-between; /* Eevenly space out items */
+    align-items: flex-end; /* Icons start at the end */
+    margin-right: 10px;
+    padding-right: 10px;
+    padding-left: 50px ;
+}
+
+.icons:hover {
+    transform: translateY(-2px);
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.8));
+}
+
+.header{
+    min-height: 100vh; /* 100% of the viewport height */
+    width: 100%;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url(../IMAGES/about.jpg);  /* Background Image with dark transparent overlay */
+    background-position: center; 
+    background-size: cover;
+    position: relative;
+}
+
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img{
+    width: 150px;
+}
+
+.text-box{
+    width: 90%;
+    color: #fffffc;
+    position: absolute;
+    top: 350px;
+    left: 700px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.text-box h1{
+    padding-top: 0px;
+    font-size: 40px;
+}
+
+.text-box p{
+    margin: 10px 0 40px;
+    font-size: 16px;
+    color: #fffffc;
+}
+  
+.button {
+    color: #fffffc;
+    border: 1px solid #fffffc;
+    padding: 10px 30px;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+  
+.button:hover {
+    border: 1px solid #ffc857;
+    background: #ffc857;
+    transition: 1s;
+}
+
+.button-group {
+    align-items: flex-start; /* Instead of center */
+}
+
+.site-footer{
+    background-color: #003554;
+    color: #fffffc;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+@media (max-width: 1049px) {
+header {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+  
+.logo {
+    margin: 10px 0;
+    height: 80px;
+}
+  
+.icons {
+    margin: 5px;
+    padding: 0 10px;
+    height: 35px;
+}
+  
+nav {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+}
+  
+nav img {
+    width: 120px;
+    margin-bottom: 0px;
+}
+  
+.text-box {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 0px auto 0 auto;
+    text-align: center;
+    width: 90%;
+    max-width: 100%;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+  
+.text-box h1 {
+    font-size: 32px;
+    padding-top: 20px;
+    margin: 0;
+}
+  
+.text-box p {
+    font-size: 14px;
+    margin: 10px 0 25px;
+}
+  
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding-bottom: 25px;
+}
+  
+.button {
+    width: 90%;
+    max-width: 220px;
+    padding: 10px 25px;
+    font-size: 13px;
+    line-height: 1.2;
+    text-align: center;
+}
+  
+.site-footer {
+    font-size: 16px;
+    padding: 15px 0;
+    position: static;
+    bottom: auto;
+    width: 100%;
+}
+}
+    
+@media (max-width: 600px) {
+header {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+      
+.logo {
+    margin: 10px 0;
+    height: 60px;
+}
+      
+.icons {
+    margin: 5px;
+    padding: 0 10px;
+    height: 25px;
+}
+      
+nav {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+}
+      
+nav img {
+    width: 100px;
+    margin-bottom: 0px;
+}
+      
+.text-box {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 0px auto 0 auto;
+    text-align: center;
+    width: 90%;
+    max-width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+      
+.text-box h1 {
+    font-size: 22px;
+    padding-top: 20px;
+    margin: 0;
+}
+      
+.text-box p {
+    font-size: 12px;
+    margin: 8px 0 20px;
+}
+      
+.button-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 20px;
+}
+      
+.button {
+    width: 90%;
+    max-width: 200px;
+    padding: 8px 20px;
+    font-size: 13px;
+    line-height: 1.2;
+    text-align: center;
+}
+      
+.site-footer {
+    font-size: 16px;
+    padding: 15px 0;
+    position: static;
+    bottom: auto;
+    width: 100%;
+}
+}

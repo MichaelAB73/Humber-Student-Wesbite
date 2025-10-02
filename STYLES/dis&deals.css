@@ -25,8 +25,7 @@ header {
 
 .logo {
     height: 100px;
-    margin-right: 600px;
-    padding-left: 50px;
+    margin-right: 400px;
 }
 
 .icons {
@@ -35,15 +34,19 @@ header {
     justify-content: space-between;
     align-items: flex-end;
     margin-right: 10px;
-    padding-right: 0;
+    padding-right: 10px;
     padding-left: 50px ;
 }
 
+.icons:hover {
+    transform: translateY(-2px);
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.8));
+}
 
 .header{
     min-height: 100vh;
     width: 100%;
-    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url(../IMAGES/Spa.jpg);
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url(../IMAGES/dis_bg.jpg);
     background-position: center;
     background-size: cover;
     position: relative;
@@ -55,6 +58,7 @@ nav{
     justify-content: space-between;
     align-items: center;
 }
+
 nav img{
     width: 150px;
 }
@@ -116,6 +120,7 @@ nav img{
     margin: 5%;
     display: grid;
     justify-content: center;
+    margin: 50px 50px 0 50px;
 }
 
 .dis-col{
@@ -126,8 +131,14 @@ nav img{
     margin-bottom: 5%;
     padding: 20px 12px;
     box-sizing: border-box;
-    transition: 0.5s;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
 
+.dis-col:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 .H-Main {
@@ -157,6 +168,123 @@ h2{
     width: 100%;
 }
 
+@media (max-width: 1063px) {
+header {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: -50px;
+}
+    
+.logo {
+    margin-right: 200px;
+    height: 80px;
+}
+    
+.icons {
+    padding-left: 20px;
+    margin-right: 5px;
+    height: 40px;
+}
+    
+.text-box {
+    position: relative;
+    width: 90%;
+    left: auto;
+    transform: none;
+    margin: 50px auto 0 auto;
+    text-align: center;
+}
+    
+.text-box h1 {
+    padding-top: 200px;
+    font-size: 32px;
+}
+    
+.text-box p {
+    font-size: 14px;
+}
+    
+nav img {
+    width: 120px;
+}
+    
+.Visit-btn {
+    display: inline-block;
+    width: auto;
+    padding: 10px 30px;
+    font-size: 14px;
+    text-align: center;
+}
+    
+.dis-col {
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+}
+    
+@media (max-width: 600px) {
+header {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 0px;
+}
+    
+.logo {
+    margin: 10px 0;
+    height: 60px;
+}
+    
+.icons {
+    margin: 5px;
+    padding: 0 10px;
+    height: 25px;
+}
+    
+nav {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+}
+    
+nav img {
+    width: 100px;
+    margin-bottom: 0px;
+}
+    
+.text-box {
+    margin-top: 0px;
+    padding: 150px 10px;
+    text-align: center;
+}
+    
+.text-box h1 {
+    font-size: 22px;
+}
+    
+.text-box p {
+    font-size: 12px;
+    margin: 8px 0 20px;
+}
+    
+.Visit-btn {
+    width: 200px;
+    padding: 8px 20px;
+    font-size: 13px;
+}
+    
+.dis-col {
+    width: 100%;
+    margin-bottom: 15px;
+}
+    
+.site-footer {
+    font-size: 14px;
+    padding: 15px 0;
+    text-align: center;
+}
+}
+    
 
 
 
